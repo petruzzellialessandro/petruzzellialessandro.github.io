@@ -5,4 +5,4 @@ author = "Alessandro Petruzzelli"
 draft = true
 +++
 
-Ciao! Sono Alessandro Petruzzelli, dottorando in Intelligenza Artificiale.
+Ciao! Sono Alessandro Petruzzelli, ricercatore in Intelligenza Artificiale.

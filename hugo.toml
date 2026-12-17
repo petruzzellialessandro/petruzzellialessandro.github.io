@@ -20,9 +20,9 @@ unsafe = true
 [params]
 author = "Alessandro Petruzzelli"
 # license = '<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA-4.0</a>'
-description = "Alessandro Petruzzelli – AI researcher and PhD candidate at the University of Bari Aldo Moro, working on LLM-based recommender systems."
-keywords = "Alessandro Petruzzelli,AI,LLM,recommender systems,PhD,University of Bari"
-info = "AI Researcher · PhD Candidate in Computer Science"
+description = "Alessandro Petruzzelli – AI researcher with a PhD in Computer Science, working on LLM-based recommender systems."
+keywords = "Alessandro Petruzzelli,AI,LLM,recommender systems,PhD"
+info = "AI Researcher · PhD in Computer Science"
 avatarURL = "https://avatars.githubusercontent.com/u/47218421?v=4"
 #gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
@@ -161,13 +161,13 @@ url = "https://www.linkedin.com/in/ale-petruzzelli/"
 name = "Email"
 icon = "fa-solid fa-envelope fa-2x"
 weight = 5
-url = "mailto:alessandro.petruzzelli@uniba.it"
+url = "mailto:petruzzellialessandro2@gmail.com"
 
 [languages.en]
 languageName = ":uk:"
 
 [languages.en.params]
-bio = "I am a PhD candidate in Computer Science (Artificial Intelligence) at the University of Bari Aldo Moro, in the SWAP research group. My research focuses on **Large Language Model-based recommender systems**: knowledge injection, user-behavior modeling and conversational AI."
+bio = "I am an AI researcher with a PhD in Computer Science. My research focuses on **Large Language Model-based recommender systems**: knowledge injection, user-behavior modeling and conversational AI."
 
 [[languages.en.menu.main]]
 name = "Teaching"
@@ -194,8 +194,8 @@ languageName = ":it:"
 languageCode = "it-it"
 
 [languages.it.params]
-info = "AI Researcher · Dottorando in Informatica"
-bio = "Sono dottorando in Informatica (Intelligenza Artificiale) presso l'Università degli Studi di Bari Aldo Moro, nel gruppo di ricerca SWAP. La mia ricerca riguarda i **sistemi di raccomandazione basati su Large Language Model**: knowledge injection, modellazione del comportamento degli utenti e AI conversazionale."
+info = "AI Researcher · Dottore di ricerca in Informatica"
+bio = "Sono un ricercatore in Intelligenza Artificiale con un dottorato in Informatica. La mia ricerca riguarda i **sistemi di raccomandazione basati su Large Language Model**: knowledge injection, modellazione del comportamento degli utenti e AI conversazionale."
 
 [[languages.it.menu.main]]
 name = "Didattica"
